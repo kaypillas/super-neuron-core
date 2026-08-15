@@ -1,0 +1,31 @@
+{
+  "initial_state": {
+    "v_mV": -70.0,
+    "m_na": 0.009792721589731804,
+    "h_na": 0.9182913496345025,
+    "n_kv": 0.00026041581596238263,
+    "n_km": 0.011607316445304633,
+    "m_ca": 0.00004111870866602843,
+    "h_ca": 0.6412202882565632,
+    "n_kca": 0.000049997500124993755,
+    "cai_mM": 0.0001
+  },
+  "one_step_voltage_mV": {
+    "0.0": -70.00024920335355,
+    "6.0": -69.80025058997457,
+    "7.0": -69.76691748772386,
+    "60.0": -68.00026305930224
+  },
+  "phase46": {
+    "0": {"threshold_crossings": 0, "spikes": 0, "latency_ms": null, "peak_mV": -70.0},
+    "2": {"threshold_crossings": 1, "spikes": 0, "latency_ms": null, "peak_mV": -21.104813},
+    "4": {"threshold_crossings": 1, "spikes": 0, "latency_ms": null, "peak_mV": -7.376122},
+    "6": {"threshold_crossings": 1, "spikes": 0, "latency_ms": null, "peak_mV": -0.103749},
+    "7": {"threshold_crossings": 1, "spikes": 1, "latency_ms": 4.85, "peak_mV": 2.420123},
+    "8": {"threshold_crossings": 1, "spikes": 1, "latency_ms": 4.275, "peak_mV": 4.524227},
+    "10": {"threshold_crossings": 1, "spikes": 1, "latency_ms": 3.475, "peak_mV": 7.916381},
+    "20": {"threshold_crossings": 1, "spikes": 1, "latency_ms": 1.925, "peak_mV": 18.305161},
+    "40": {"threshold_crossings": 1, "spikes": 1, "latency_ms": 1.075, "peak_mV": 30.495861},
+    "60": {"threshold_crossings": 1, "spikes": 2, "latency_ms": 0.775, "peak_mV": 39.680778}
+  }
+}
