@@ -36,9 +36,22 @@ plasticity, routing, network behavior, parameter fitting, or adapter layer.
 The batch API intentionally uses deterministic scalar-semantics iteration; it
 does not claim vectorized performance.
 
+The supported public-surface and identity rules are documented in
+[`INTEROPERABILITY.md`](INTEROPERABILITY.md). The package includes a `py.typed`
+marker for static type-checking consumers.
+
 ## Package boundary
 
 This package imports no `bio-neuron`, `superNeuron`, NumPy, Torch, JAX, Brian2,
 or NEST code. Version 1.0.0 is build-and-verify only. Runtime replacement,
 optimization, publication, and biological-validity claims are outside this
 release boundary.
+
+The current tree is a publication-readiness candidate only. The owner-selected
+software license, external evidence retention, and any public upload remain
+release gates.
+
+For a reproducible local dry-run after installing the build tool, use
+`python tools/build_release.py --outdir <output-directory> --epoch 1760000000`.
+The helper normalizes source-archive metadata; it does not upload or publish
+anything.
