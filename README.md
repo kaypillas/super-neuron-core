@@ -47,9 +47,9 @@ or NEST code. Version 1.0.0 is build-and-verify only. Runtime replacement,
 optimization, publication, and biological-validity claims are outside this
 release boundary.
 
-The current tree is a publication-readiness candidate only. The owner-selected
-software license, external evidence retention, and any public upload remain
-release gates.
+The current tree is a publication-readiness candidate only. The package is
+licensed under Apache-2.0; external evidence retention and any public upload
+remain release gates.
 
 For a reproducible local dry-run after installing the build tool, use
 `python tools/build_release.py --outdir <output-directory> --epoch 1760000000`.

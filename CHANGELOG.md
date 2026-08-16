@@ -10,5 +10,5 @@
 - Added compact Phase 2A and Phase 46 conformance fixtures.
 
 This entry describes a publication-readiness candidate. No PyPI upload or
-GitHub release has been performed. The owner-selected software license and
-external evidence retention remain release gates.
+GitHub release has been performed. External evidence retention remains a
+release gate, and a separate Owner release authorization is required.
